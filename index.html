@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Key of Solomon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      padding: 2em;
+      background-color: #f0f0f0;
+    }
+    h1 {
+      color: #222;
+    }
+    .paypal-button {
+      margin-top: 30px;
+    }
+    .download-link {
+      margin-top: 30px;
+      display: none;
+    }
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #0070ba;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+    a {
+      font-size: 18px;
+      color: #0070ba;
+      text-decoration: none;
+    }
+  </style>
+
+  <!-- PayPal SDK -->
+  <script src="https://www.paypal.com/sdk/js?client-id=BAAS34mQODYDszFmuEYIzkdjxV6u97cDehyH3y1lcC3vm8XOoQyp8PSMIC4XsXqlpBiJjoauRsddYvi4&components=hosted-buttons&disable-funding=venmo&currency=USD"></script>
+</head>
+<body>
+  <h1>The Key of Solomon</h1>
+  <p>Unlock the secrets. Pay to download the full scroll.</p>
+
+  <!-- PayPal Button -->
+  <div class="paypal-button">
+    <div id="paypal-container-VYGL4W3HM8QBL"></div>
+    <script>
+      paypal.HostedButtons({
+        hostedButtonId: "VYGL4W3HM8QBL",
+      }).render("#paypal-container-VYGL4W3HM8QBL");
+    </script>
+  </div>
+
+  <!-- Reveal Button -->
+  <button onclick="showDownload()">Reveal Download</button>
+
+  <!-- Download Link -->
+  <div class="download-link" id="download">
+    <a href="https://drive.google.com/uc?export=download&id=1q9wqzETe-oYMOoclN4gD0WtHkUw7aGX3" download>📘 Download the Book</a>
+  </div>
+
+  <script>
+    function
